@@ -10,7 +10,11 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -109,26 +113,32 @@ fun RuleSelector(rule: Rule, onChange: (Rule) -> Unit, modifier: Modifier = Modi
 /** The large version on the app detail screen, with words under each icon. */
 @Composable
 fun RuleCards(rule: Rule, onChange: (Rule) -> Unit) {
-    Row(Modifier.fillMaxWidth().selectableGroup(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    // IntrinsicSize.Min + fillMaxHeight: all three cards take the height of the tallest,
+    // so a label that wraps to two lines (common in Bangla) doesn't make one card bigger.
+    Row(
+        Modifier.fillMaxWidth().height(IntrinsicSize.Min).selectableGroup(),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
         Rule.entries.forEach { r ->
             val selected = r == rule
             Surface(
                 modifier = Modifier
                     .weight(1f)
+                    .fillMaxHeight()
                     .selectable(selected = selected, role = Role.RadioButton, onClick = { onChange(r) }),
                 shape = RoundedCornerShape(14.dp),
                 color = if (selected) r.color() else MaterialTheme.colorScheme.surfaceContainer,
                 border = if (selected) null else androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
             ) {
                 Column(
-                    Modifier.padding(vertical = 14.dp, horizontal = 6.dp),
+                    Modifier.fillMaxSize().padding(vertical = 12.dp, horizontal = 6.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically),
                 ) {
                     val fg = if (selected) Color.White else MaterialTheme.colorScheme.onSurface
                     Icon(painterResource(r.icon), null, tint = fg, modifier = Modifier.size(22.dp))
                     Text(
-                        stringResource(r.label), color = fg, fontSize = 13.sp, textAlign = TextAlign.Center,
+                        stringResource(r.label), color = fg, fontSize = 13.sp, lineHeight = 17.sp, textAlign = TextAlign.Center,
                         fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
                     )
                 }

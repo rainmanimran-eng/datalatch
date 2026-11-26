@@ -86,4 +86,9 @@
     <string name="tile_cut">%1$s: মোবাইল ডেটা বন্ধ</string>
     <string name="tile_restored">%1$s: মোবাইল ডেটা আবার চালু</string>
     <string name="tile_need_access">টাইলটি যাতে বুঝতে পারে আপনি কোন অ্যাপ ব্যবহার করছেন, সেজন্য ব্যবহার-তথ্যের অনুমতি দিন।</string>
+
+    <string name="restricted_title">আরেকটি ধাপ বাকি</string>
+    <string name="restricted_body">Play Store-এর বাইরে থেকে ইনস্টল করা অ্যাপের জন্য Android এই অনুমতি আটকে রাখে। অনুমতি দিতে:\n\n১. \"অ্যাপের তথ্য খুলুন\"-এ চাপুন।\n২. ওপরে ডান দিকের ⋮ মেনুতে চাপুন, তারপর \"Allow restricted settings\" (সীমাবদ্ধ সেটিংসের অনুমতি দিন) বেছে নিয়ে নিশ্চিত করুন।\n৩. ফিরে এসে আবার \"অনুমতি দিন\"-এ চাপুন।</string>
+    <string name="open_app_info">অ্যাপের তথ্য খুলুন</string>
+    <string name="open_usage_access">ব্যবহার-তথ্যের সেটিংস</string>
 </resources>

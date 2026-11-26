@@ -40,6 +40,7 @@ import app.datalatch.data.NetType
 import app.datalatch.ui.AppIcon
 import app.datalatch.ui.Card
 import app.datalatch.ui.MainViewModel
+import app.datalatch.ui.UsageAccessButton
 import app.datalatch.ui.formatBytes
 import app.datalatch.ui.theme.LocalRuleColors
 
@@ -100,9 +101,7 @@ fun HomeScreen(vm: MainViewModel, onToggle: (Boolean) -> Unit, onOpenApp: (Strin
             val u = usage
             if (!hasAccess) {
                 Text(stringResource(R.string.usage_access_needed), color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Button(onClick = { context.startActivity(Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS)) }) {
-                    Text(stringResource(R.string.grant))
-                }
+                UsageAccessButton()
             } else if (u != null) {
                 Text(formatBytes(u.totalBytes), fontSize = 30.sp, fontWeight = FontWeight.Bold)
                 val top = u.apps.take(5)

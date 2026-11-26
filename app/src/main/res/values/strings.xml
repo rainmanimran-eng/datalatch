@@ -87,4 +87,9 @@
     <string name="tile_cut">%1$s: mobile data cut</string>
     <string name="tile_restored">%1$s: mobile data back</string>
     <string name="tile_need_access">Allow usage access so the tile knows which app you are using.</string>
+
+    <string name="restricted_title">One more step</string>
+    <string name="restricted_body">Android blocks this permission for apps installed from outside the Play Store. To allow it:\n\n1. Tap \"Open app info\".\n2. Tap the ⋮ menu at the top right, then \"Allow restricted settings\", and confirm.\n3. Come back and tap \"Allow\" again.</string>
+    <string name="open_app_info">Open app info</string>
+    <string name="open_usage_access">Open usage access</string>
 </resources>

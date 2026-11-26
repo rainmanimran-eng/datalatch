@@ -36,6 +36,7 @@ import app.datalatch.ui.Card
 import app.datalatch.ui.MainViewModel
 import app.datalatch.ui.RuleCards
 import app.datalatch.ui.SectionLabel
+import app.datalatch.ui.UsageAccessButton
 
 @Composable
 fun SettingsScreen(vm: MainViewModel, modifier: Modifier = Modifier) {
@@ -85,9 +86,7 @@ fun SettingsScreen(vm: MainViewModel, modifier: Modifier = Modifier) {
             if (hasAccess) {
                 Text(stringResource(R.string.usage_access_done), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.SemiBold)
             } else {
-                Button(onClick = { context.startActivity(Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS)) }) {
-                    Text(stringResource(R.string.grant))
-                }
+                UsageAccessButton()
             }
         }
 
