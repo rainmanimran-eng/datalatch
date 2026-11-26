@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">DataLatch</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="firewall_on">Protection on</string>
+    <string name="firewall_off">Protection off</string>
+    <string name="firewall_switch">Turn protection on or off</string>
+    <string name="firewall_off_hint">Turn it on to start controlling which apps use your data.</string>
+    <string name="on_mobile">On mobile data</string>
+    <string name="on_wifi">On Wi-Fi</string>
+    <string name="no_network">No connection</string>
+    <plurals name="apps_count">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apps</item>
+    </plurals>
+    <string name="blocked_right_now">blocked right now</string>
+
+    <string name="rule_both">Mobile + Wi-Fi</string>
+    <string name="rule_wifi">Wi-Fi only</string>
+    <string name="rule_blocked">Blocked</string>
+
+    <string name="search_apps">Search apps</string>
+    <string name="filter_installed">Installed</string>
+    <string name="filter_system">System</string>
+    <string name="filter_restricted">Restricted</string>
+    <string name="empty_search">No apps match</string>
+    <string name="system_app">System app</string>
+    <string name="important_short">Important system app</string>
+    <string name="important_system">Important system app. Blocking it may break calls, SMS, updates or Google services.</string>
+
+    <string name="detail_rule">Network access</string>
+    <string name="offline_mode">Offline mode</string>
+    <string name="offline_mode_desc">Cut mobile data for this app until you turn it off. Great for downloaded songs and videos.</string>
+    <string name="offline_on">Offline mode on</string>
+    <string name="offline_not_needed">This app already can\'t use mobile data.</string>
+    <string name="back">Back</string>
+
+    <string name="today_mobile">Mobile data today</string>
+    <string name="blocked_today">Blocked today</string>
+    <plurals name="blocked_attempts">
+        <item quantity="one">%d connection attempt blocked</item>
+        <item quantity="other">%d connection attempts blocked</item>
+    </plurals>
+    <string name="no_blocks">Nothing blocked yet today</string>
+    <string name="usage_access_needed">Allow usage access to see how much mobile data each app uses.</string>
+    <string name="grant">Allow</string>
+    <string name="uid_system">Android system</string>
+    <string name="uid_tethering">Hotspot / tethering</string>
+    <string name="uid_removed">Removed apps</string>
+    <string name="uid_unknown">Unknown</string>
+
+    <string name="settings_language">Language</string>
+    <string name="settings_default_rule">Rule for newly installed apps</string>
+    <string name="settings_notify_new">Ask me when a new app is installed</string>
+    <string name="settings_setup">Setup</string>
+    <string name="always_on_title">Keep DataLatch always on</string>
+    <string name="always_on_body">In Android settings, open VPN, tap the gear next to DataLatch and turn on \"Always-on VPN\". Leave \"Block connections without VPN\" off, or the apps you allowed will lose internet too.</string>
+    <string name="open_vpn_settings">Open VPN settings</string>
+    <string name="usage_access_title">Usage access</string>
+    <string name="usage_access_body">Lets DataLatch show data use per app, and lets the Offline mode tile know which app you are using.</string>
+    <string name="usage_access_done">Allowed ✓</string>
+    <string name="privacy_title">Your privacy</string>
+    <string name="privacy_body">No ads. No tracking. No account. DataLatch doesn\'t even have internet permission: everything happens on your phone.</string>
+    <string name="version">Version %1$s</string>
+
+    <string name="channel_status">Protection status</string>
+    <string name="channel_new_apps">New apps</string>
+    <plurals name="notif_mobile">
+        <item quantity="one">On mobile data · %d app blocked</item>
+        <item quantity="other">On mobile data · %d apps blocked</item>
+    </plurals>
+    <plurals name="notif_wifi">
+        <item quantity="one">On Wi-Fi · %d app blocked</item>
+        <item quantity="other">On Wi-Fi · %d apps blocked</item>
+    </plurals>
+    <string name="new_app_title">%1$s was installed</string>
+    <string name="new_app_body">Rule: %1$s. Allow mobile data?</string>
+    <string name="allow_mobile">Allow mobile data</string>
+    <string name="keep_rule">Keep</string>
+    <string name="vpn_failed">DataLatch couldn\'t start. Another VPN may be on.</string>
+
+    <string name="tile_label">Offline mode</string>
+    <string name="tile_no_app">Open an app first, then use this tile.</string>
+    <string name="tile_cut">%1$s: mobile data cut</string>
+    <string name="tile_restored">%1$s: mobile data back</string>
+    <string name="tile_need_access">Allow usage access so the tile knows which app you are using.</string>
+</resources>

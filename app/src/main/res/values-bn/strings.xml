@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">হোম</string>
+    <string name="tab_apps">অ্যাপ</string>
+    <string name="tab_settings">সেটিংস</string>
+
+    <string name="firewall_on">সুরক্ষা চালু</string>
+    <string name="firewall_off">সুরক্ষা বন্ধ</string>
+    <string name="firewall_switch">সুরক্ষা চালু বা বন্ধ করুন</string>
+    <string name="firewall_off_hint">কোন অ্যাপ আপনার ডেটা ব্যবহার করবে তা নিয়ন্ত্রণ করতে চালু করুন।</string>
+    <string name="on_mobile">মোবাইল ডেটায়</string>
+    <string name="on_wifi">ওয়াই-ফাইতে</string>
+    <string name="no_network">সংযোগ নেই</string>
+    <plurals name="apps_count">
+        <item quantity="one">%dটি অ্যাপ</item>
+        <item quantity="other">%dটি অ্যাপ</item>
+    </plurals>
+    <string name="blocked_right_now">এখন বন্ধ আছে</string>
+
+    <string name="rule_both">মোবাইল + ওয়াই-ফাই</string>
+    <string name="rule_wifi">শুধু ওয়াই-ফাই</string>
+    <string name="rule_blocked">বন্ধ</string>
+
+    <string name="search_apps">অ্যাপ খুঁজুন</string>
+    <string name="filter_installed">ইনস্টল করা</string>
+    <string name="filter_system">সিস্টেম</string>
+    <string name="filter_restricted">সীমিত</string>
+    <string name="empty_search">কোনো অ্যাপ মেলেনি</string>
+    <string name="system_app">সিস্টেম অ্যাপ</string>
+    <string name="important_short">গুরুত্বপূর্ণ সিস্টেম অ্যাপ</string>
+    <string name="important_system">গুরুত্বপূর্ণ সিস্টেম অ্যাপ। বন্ধ করলে কল, SMS, আপডেট বা Google সেবা কাজ না-ও করতে পারে।</string>
+
+    <string name="detail_rule">নেটওয়ার্ক অ্যাক্সেস</string>
+    <string name="offline_mode">অফলাইন মোড</string>
+    <string name="offline_mode_desc">আপনি বন্ধ না করা পর্যন্ত এই অ্যাপের মোবাইল ডেটা বন্ধ থাকবে। ডাউনলোড করা গান ও ভিডিওর জন্য দারুণ।</string>
+    <string name="offline_on">অফলাইন মোড চালু</string>
+    <string name="offline_not_needed">এই অ্যাপ এমনিতেই মোবাইল ডেটা ব্যবহার করতে পারে না।</string>
+    <string name="back">পেছনে</string>
+
+    <string name="today_mobile">আজকের মোবাইল ডেটা</string>
+    <string name="blocked_today">আজ আটকানো হয়েছে</string>
+    <plurals name="blocked_attempts">
+        <item quantity="one">%dটি সংযোগের চেষ্টা আটকানো হয়েছে</item>
+        <item quantity="other">%dটি সংযোগের চেষ্টা আটকানো হয়েছে</item>
+    </plurals>
+    <string name="no_blocks">আজ এখনো কিছু আটকানো হয়নি</string>
+    <string name="usage_access_needed">কোন অ্যাপ কত মোবাইল ডেটা ব্যবহার করছে দেখতে ব্যবহার-তথ্যের অনুমতি দিন।</string>
+    <string name="grant">অনুমতি দিন</string>
+    <string name="uid_system">Android সিস্টেম</string>
+    <string name="uid_tethering">হটস্পট / টিথারিং</string>
+    <string name="uid_removed">মুছে ফেলা অ্যাপ</string>
+    <string name="uid_unknown">অজানা</string>
+
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_default_rule">নতুন ইনস্টল করা অ্যাপের নিয়ম</string>
+    <string name="settings_notify_new">নতুন অ্যাপ ইনস্টল হলে আমাকে জিজ্ঞেস করুন</string>
+    <string name="settings_setup">সেটআপ</string>
+    <string name="always_on_title">DataLatch সবসময় চালু রাখুন</string>
+    <string name="always_on_body">Android সেটিংসে VPN খুলুন, DataLatch-এর পাশের গিয়ার আইকনে চাপুন এবং \"Always-on VPN\" চালু করুন। \"Block connections without VPN\" বন্ধ রাখুন, নইলে যেসব অ্যাপকে অনুমতি দিয়েছেন সেগুলোও ইন্টারনেট পাবে না।</string>
+    <string name="open_vpn_settings">VPN সেটিংস খুলুন</string>
+    <string name="usage_access_title">ব্যবহার-তথ্যের অনুমতি</string>
+    <string name="usage_access_body">এতে DataLatch প্রতিটি অ্যাপের ডেটা ব্যবহার দেখাতে পারে, আর অফলাইন মোড টাইল বুঝতে পারে আপনি কোন অ্যাপ ব্যবহার করছেন।</string>
+    <string name="usage_access_done">অনুমতি দেওয়া হয়েছে ✓</string>
+    <string name="privacy_title">আপনার গোপনীয়তা</string>
+    <string name="privacy_body">কোনো বিজ্ঞাপন নেই। কোনো ট্র্যাকিং নেই। কোনো অ্যাকাউন্ট নেই। DataLatch-এর ইন্টারনেট অনুমতিই নেই: সব কাজ আপনার ফোনেই হয়।</string>
+    <string name="version">সংস্করণ %1$s</string>
+
+    <string name="channel_status">সুরক্ষার অবস্থা</string>
+    <string name="channel_new_apps">নতুন অ্যাপ</string>
+    <plurals name="notif_mobile">
+        <item quantity="one">মোবাইল ডেটায় · %dটি অ্যাপ বন্ধ</item>
+        <item quantity="other">মোবাইল ডেটায় · %dটি অ্যাপ বন্ধ</item>
+    </plurals>
+    <plurals name="notif_wifi">
+        <item quantity="one">ওয়াই-ফাইতে · %dটি অ্যাপ বন্ধ</item>
+        <item quantity="other">ওয়াই-ফাইতে · %dটি অ্যাপ বন্ধ</item>
+    </plurals>
+    <string name="new_app_title">%1$s ইনস্টল হয়েছে</string>
+    <string name="new_app_body">নিয়ম: %1$s। মোবাইল ডেটা দেবেন?</string>
+    <string name="allow_mobile">মোবাইল ডেটা দিন</string>
+    <string name="keep_rule">যেমন আছে রাখুন</string>
+    <string name="vpn_failed">DataLatch চালু করা যায়নি। হয়তো অন্য কোনো VPN চালু আছে।</string>
+
+    <string name="tile_label">অফলাইন মোড</string>
+    <string name="tile_no_app">আগে একটি অ্যাপ খুলুন, তারপর এই টাইল ব্যবহার করুন।</string>
+    <string name="tile_cut">%1$s: মোবাইল ডেটা বন্ধ</string>
+    <string name="tile_restored">%1$s: মোবাইল ডেটা আবার চালু</string>
+    <string name="tile_need_access">টাইলটি যাতে বুঝতে পারে আপনি কোন অ্যাপ ব্যবহার করছেন, সেজন্য ব্যবহার-তথ্যের অনুমতি দিন।</string>
+</resources>
