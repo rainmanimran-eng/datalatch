@@ -33,7 +33,7 @@
 
     <string name="detail_rule">Network access</string>
     <string name="offline_mode">Offline mode</string>
-    <string name="offline_mode_desc">Cut mobile data for this app until you turn it off. Great for downloaded songs and videos.</string>
+    <string name="offline_mode_desc">Cut mobile data for this app until you turn it off.</string>
     <string name="offline_on">Offline mode on</string>
     <string name="offline_not_needed">This app already can\'t use mobile data.</string>
     <string name="back">Back</string>

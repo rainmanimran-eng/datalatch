@@ -32,7 +32,7 @@
 
     <string name="detail_rule">নেটওয়ার্ক অ্যাক্সেস</string>
     <string name="offline_mode">অফলাইন মোড</string>
-    <string name="offline_mode_desc">আপনি বন্ধ না করা পর্যন্ত এই অ্যাপের মোবাইল ডেটা বন্ধ থাকবে। ডাউনলোড করা গান ও ভিডিওর জন্য দারুণ।</string>
+    <string name="offline_mode_desc">আপনি বন্ধ না করা পর্যন্ত এই অ্যাপের মোবাইল ডেটা বন্ধ থাকবে।</string>
     <string name="offline_on">অফলাইন মোড চালু</string>
     <string name="offline_not_needed">এই অ্যাপ এমনিতেই মোবাইল ডেটা ব্যবহার করতে পারে না।</string>
     <string name="back">পেছনে</string>
