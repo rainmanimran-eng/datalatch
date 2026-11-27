@@ -30,3 +30,6 @@ body{margin:0;font-family:Inter,'Hind Siliguri',sans-serif;color:#141A18}
 .sw{width:46px;height:28px;border-radius:14px;background:#0F766E;position:relative;flex-shrink:0}
 .sw::after{content:"";position:absolute;right:4px;top:4px;width:20px;height:20px;border-radius:50%;background:#fff}
 .sw.offsw{background:#E3E6E3;border:2px solid #8A9490}.sw.offsw::after{left:4px;right:auto;top:4px;width:16px;height:16px;background:#8A9490}
+
+.shot.bn,.shot.bn .screen{font-family:'Hind Siliguri',Inter,sans-serif}
+.shot.bn .head h1{font-family:'Hind Siliguri',sans-serif;font-size:36px;line-height:1.3}
