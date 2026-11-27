@@ -124,7 +124,7 @@ const feature = () => `<div style="width:1024px;height:500px;background:#0E2A26;
     <div style="display:flex;gap:10px;margin-top:8px">${(bn ? ['বিজ্ঞাপন নেই', 'ট্র্যাকিং নেই', 'অ্যাকাউন্ট নেই'] : ['No ads', 'No tracking', 'No account']).map(x => `<span style="border:1.5px solid #5EEAD4;color:#CCFBF1;border-radius:20px;padding:7px 16px;font-size:17px;font-weight:600">${x}</span>`).join('')}</div>
   </div></div>`;
 
-const icon = `<div style="width:512px;height:512px;background:#0E2A26;display:flex;align-items:center;justify-content:center">${I.shield('#5EEAD4', '#0E2A26', 300)}</div>`;
+const icon = `<div style="width:512px;height:512px;background:#0E2A26;display:flex;align-items:center;justify-content:center">${I.shield('#5EEAD4', '#0E2A26', 320)}</div>`;
 
 (async () => {
   const browser = await chromium.launch();
