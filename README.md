@@ -86,3 +86,7 @@ Tech: Kotlin, Jetpack Compose (Material 3), Room. Minimum Android 10, targets An
   function is an on-device firewall; no traffic leaves the phone.
 - `QUERY_ALL_PACKAGES`: needed to list every app so it can have a rule. Declare it.
 - Foreground service type `specialUse`: explain it keeps the firewall running.
+
+## License
+
+MIT — see LICENSE.
